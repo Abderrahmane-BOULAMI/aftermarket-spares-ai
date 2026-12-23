@@ -1,0 +1,108 @@
+{
+  "data_quality": {
+    "raw_lines": 46098,
+    "duplicates_removed": 895,
+    "returns_separated": 448,
+    "part_numbers_fixed": 13426,
+    "dates_fixed": 11189,
+    "quarantined": 224,
+    "quarantine_reasons": {
+      "part number missing or unreadable": 224
+    },
+    "clean_lines": 44531,
+    "true_units": 54859,
+    "clean_units": 54591,
+    "units_recovered_pct": 99.51,
+    "true_lines_lost": 224,
+    "unexpected_lines": 0
+  },
+  "lake": {
+    "files_written": 140,
+    "gold_rows": 19200,
+    "parts": 320,
+    "months": 72
+  },
+  "risk": {
+    "test_rows": 5440,
+    "test_months": 17,
+    "budgets": {
+      "50": {
+        "model_caught": 43,
+        "coverage_caught": 25
+      },
+      "100": {
+        "model_caught": 76,
+        "coverage_caught": 52
+      },
+      "150": {
+        "model_caught": 103,
+        "coverage_caught": 77
+      }
+    },
+    "stockouts": 165,
+    "base_rate": 0.0303,
+    "pr_auc_model": 0.693,
+    "pr_auc_coverage": 0.439,
+    "rule": {
+      "alerts": 261,
+      "stockouts_caught": 124,
+      "recall": 0.752,
+      "precision": 0.475
+    },
+    "model_same_alerts": {
+      "alerts": 261,
+      "stockouts_caught": 126,
+      "recall": 0.764,
+      "precision": 0.483
+    },
+    "importance": {
+      "coverage": 38989.0,
+      "on_order": 3993.0,
+      "on_hand_end": 3696.0,
+      "plan_ratio": 2993.0,
+      "expected_next": 2481.0,
+      "trend3_12": 2428.0,
+      "cv12": 1893.0,
+      "arriving_next": 1788.0
+    }
+  },
+  "forecast": {
+    "overall": {
+      "moving_average_12": {
+        "wape": 0.356,
+        "bias_pct": -2.6
+      },
+      "moving_average_3": {
+        "wape": 0.388,
+        "bias_pct": -2.4
+      },
+      "ma12_x_flight_plan": {
+        "wape": 0.351,
+        "bias_pct": 0.4
+      },
+      "lightgbm": {
+        "wape": 0.355,
+        "bias_pct": -1.4
+      }
+    },
+    "by_segment": {
+      "business_jet": {
+        "lightgbm": 0.714,
+        "moving_average_12": 0.716
+      },
+      "regional": {
+        "lightgbm": 0.388,
+        "moving_average_12": 0.394
+      },
+      "single_aisle": {
+        "lightgbm": 0.272,
+        "moving_average_12": 0.27
+      },
+      "wide_body": {
+        "lightgbm": 0.584,
+        "moving_average_12": 0.585
+      }
+    }
+  },
+  "split": "train up to 2024-12, test after"
+}
